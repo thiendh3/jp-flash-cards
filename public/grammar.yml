@@ -499,3 +499,60 @@
   example:
     - 決めた。4月から日本語を勉強することにします。
     - 健康のために、毎日運動することにした。
+- formula: 〜ば〜ほど
+  structure: Vば + Vるほど・A(い)ければ + Aほど・A(な)/Nなら + A(な)/Nほど・A(な)/Nである + あるほど
+  meaning: Càng ~ càng ~
+  example:
+    - 日本語は勉強すればするほど面白くなる。
+- formula: 〜ようなら
+  structure: Thể thường・Aな + ようなら・ようであれば
+  meaning: Nếu như ~ (giả sử có thể xảy ra thì ~)
+  example:
+    - 明日天気がいいようなら、サッカーをしましょう。
+- formula: 〜ように
+  structure: Vる・Vない + ように
+  meaning: Để V/Để không V (V không ý chí, V khả năng)
+  example:
+    - 道を間違えないように気をつけてね。
+- formula: 〜ようにする
+  structure: Vる・Vない + ようにする
+  meaning: Cố gắng V/không V (để đạt được một mục tiêu nào đó)
+  example:
+    - 電話の前にメールをするようにします。
+- formula: 〜ようにしている
+  structure: Vる・Vない + ようにしている
+  meaning: Cố gắng duy trì thói quen V/không V
+  example:
+    - 毎日７時間以上、寝るようにしてます。
+- formula: 〜ところだ
+  structure: Vる・Vている・Vた + ところだ
+  meaning: Sắp, chuẩn bị V/Đúng lúc đang V/Vừa mới V (đúng nghĩa đen)
+  example:
+    - これからご飯を食べるところです。
+- formula: 〜ばかり
+  structure: Vた + ばかり
+  meaning: Vừa mới V (theo chủ quan của người nói)
+  example:
+    - 去年、結婚したばかりだ。
+- formula: 〜って
+  structure: (1)N + って・(2)Vるんだ/A(い)んだ/N/Aなんだ + って・(3)Mệnh đề + って
+  meaning: (1)Thay cho は trong văn nói/(2)Nghe nói là ~ (trích lời)/(3) Thay cho と
+  example:
+    - 日本語って難しですか？
+    - あの二人は付き合ってるって。
+    - たら入り禁止って書きてある。
+- formula: 〜って・〜という
+  structure: N1 + って・という + N2
+  meaning: N2 gọi là N1
+  example:
+    - ベトナムって国。
+- formula: 〜らしい
+  structure: N + らしい
+  meaning: Ra dáng, đậm chất, chuẩn N
+  example:
+    - 今日は夏らしい日だね。
+- formula: 〜を中心に
+  structure: N1 + を中心に/と（して）・を中心にした/としたN2・を中心に/とするN2
+  meaning: (N2) Chủ yếu, trọng tâm là N1
+  example:
+    - この町はベトナム人観光客を中心に観光客が多い。
