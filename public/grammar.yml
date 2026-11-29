@@ -556,3 +556,123 @@
   meaning: (N2) Chủ yếu, trọng tâm là N1
   example:
     - この町はベトナム人観光客を中心に観光客が多い。
+- formula: 〜について
+  structure: N1 + について（は/も/のN2）
+  meaning: (N2) Về N1
+  example:
+    - 自分の夢についての作文。
+- formula: 〜において
+  structure: N1 + について（は/も）、〜・においてのN2・におけるN2
+  meaning: Ở, tại, trong, trên N1 (formal hơn で)
+  example:
+    - 学校における教育。
+- formula: 〜にとって
+  structure: N1 + にとって（は/も/のN2）
+  meaning: Đối với N1 thì ~ (ý kiến, đánh giá)
+  example:
+    - 国にとって若者は貴重な財産である。
+- formula: 〜に対して
+  structure: (1)N1 + にとって・に対し（は/も/のN2）・に対するN2/(2)Thể thường・Nな/Nである + のに対し（て）・Nに対して
+  meaning: (1)Đối với N1/Cho N1 (hành động, cảm xúc hướng tới N1)/(2)Trái với/So với N thì ~
+  example:
+    - 彼は女に対していつも優しいです。
+    - 発音が難しいベトナム語に対して、日本語は発音が簡単だが、漢字が多いです。
+- formula: 〜に従って
+  structure: (1)N + に従って/(2)N・Vる + に従って
+  meaning: (1)Tuân theo, theo đúng như N/(2)Cùng với N thì ~/N1 càng ~ thì N2 cũng càng ~
+  example:
+    - 交通ルールに従って、車も歩行者も通行する。
+    - 太陽が昇るに従って、気温も高くなる。
+- formula: 〜によって
+  structure: (1)(2)N・Vること + に + よって・よる・よるN/(3)Nによって
+  meaning: (1)Bằng, thông qua N/(2)Cùng với N thì ~/(2)(N2) Vì/do N1 (báo chí, thông báo)/(3) Tuỳ vào, tuỳ theo N
+  example:
+    - インターネットによって、さまざまな情報を得ることができる。
+    - 大雪によって、電車が止まりました。
+    - 人によって考え方も違います。
+- formula: 〜ことで
+  structure: Vる + ことで
+  meaning: Bằng việc ~/Thông qua việc ~/Nhờ việc ~ (thì đạt được ~)
+  example:
+    - 体を温めることで、風邪をひきにくくなるそうです。
+- formula: 〜おかげで
+  structure: Thể thường・A/Nの・A/Nである + おかげ
+  meaning: Nhờ có ~ (thanks to)
+  example:
+    - 薬のおかげか風邪が治りました。
+- formula: 〜せいで
+  structure: Thể thường・A/Nの・A/Nである + せい
+  meaning: Chỉ tại/Tại vì ~ mà (Kết quả xấu, đổ tội)
+  example:
+    - コーヒーのせいで、夜眠れなかった。
+- formula: 〜ことから
+  structure: Thể thường・A/Nである + ことから
+  meaning: Xuất phát từ ~/Vì lí do ~ (nguồn gốc xuất phát của mốt sự việc)
+  example:
+    - うちの犬は、春に生まれたことから「春」という名前になった。
+- formula: 〜そうにない・〜そうもない・〜そうにもない
+  structure: V(bỏ ます) + そうにない・そうもない・そうにもない
+  meaning: Khó mà V/Chẳng có vẻ gì sẽ V
+  example:
+    - 明日の試合で、勝てそうにありません。
+- formula: 〜がる
+  structure: Vたい・A(bỏ い) + がる
+  meaning: Miêu tả cảm xúc, trạng thái của người/vật khác
+  example:
+    - 猫が眠たがります。
+- formula: 〜始める
+  structure: V(bỏ ます) + 始める
+  meaning: Bắt đầu V
+  example:
+    - 雨が降り始める。
+- formula: 〜終わる
+  structure: V(bỏ ます) + 終わる
+  meaning: V xong/Kết thúc V
+  example:
+    - 書き終わる。
+- formula: 〜続ける
+  structure: V(bỏ ます) + 続ける
+  meaning: Duy trì, liên tục, tiếp tục V
+  example:
+    - 留学から帰っても、日本語の勉強をし続けたいと思います。
+- formula: 〜直す
+  structure: V(bỏ ます) + 直す
+  meaning: V lại/Làm lại V (cải thiện, sửa sai)
+  example:
+    - このレポートは間違いが多いので、書き直してきださい。
+- formula: 〜として
+  structure: N1 + として・としてのN2
+  meaning: (1)(N2) Với tư cách, vai trò N1/(2)(N2) Như là N1
+  example:
+    - 日本語の先生として働いています。
+    - 趣味としてピアノ習っています。
+- formula: 〜てもおかしくない・〜ても不思議じゃない
+  structure: Vても・A(い)くても・A/Nでも + おかしくない・不思議じゃない
+  meaning: Dù ~ thì cũng không có gì là, không có gì bất ngờ
+  example:
+    - そう言われたら、彼が怒ってもおかしくない。
+- formula: 〜ことか
+  structure: Thể thường・Aな + ことか
+  meaning: Vô cùng, Rất ~
+  example:
+    - どれだけ心配したことか。
+- formula: 〜だろう
+  structure: Thể thường・A・N + だろう
+  meaning: Chắc hẳn là ~/Có lẽ ~
+  example:
+    - ダイエットは大変だろうな。
+- formula: 〜だろうか
+  structure: Thể thường・A・N + だろうか
+  meaning: Không biết/Liệu rằng ~ không nhỉ?
+  example:
+    - 彼にできるだろうか。
+- formula: 〜には
+  structure: Vる + には
+  meaning: Để V thì (điều kiện/đánh giá)
+  example:
+    - 海外に行くには、パスポートが必要です。
+- formula: 〜いけないから・ので
+  structure: Vると・Vては + いけない + から・ので
+  meaning: Vì, Để V thì chết luôn, ,không được, nên phải ~
+  example:
+    - 遅れてはいけないので、早めに家を出ます。
