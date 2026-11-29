@@ -1590,9 +1590,6 @@
 - kanji: 観光
   spelling: かんこう
   meaning: du lịch, tham quan
-- kanji: 開く
-  spelling: ひらく
-  meaning: mở, tổ chức
 - kanji: 価格
   spelling: かかく
   meaning: giá cả
@@ -5901,202 +5898,602 @@
   spelling: はんせい
   meaning: suy ngẫm, kiểm điểm, hối lỗi
 - kanji: 力
+  spelling: ちから
+  meaning: sức mạnh, sức lực; năng lực
 - kanji: 運動
+  spelling: うんどう
+  meaning: vận động, thể thao; phong trào
 - kanji: 自動
+  spelling: じどう
+  meaning: tự động
 - kanji: 動画
+  spelling: どうが
+  meaning: video, hình ảnh động
 - kanji: 動物
+  spelling: どうぶつ
+  meaning: động vật
 - kanji: 不動産
+  spelling: ふどうさん
+  meaning: bất động sản
 - kanji: 働く
+  spelling: はたらく
+  meaning: làm việc; hoạt động, có tác dụng
 - kanji: 知る
+  spelling: しる
+  meaning: biết, nhận biết
 - kanji: お知らせ
+  spelling: おしらせ
+  meaning: thông báo
 - kanji: 知り合い
+  spelling: しりあい
+  meaning: người quen
 - kanji: 短い
+  spelling: みじかい
+  meaning: ngắn; ngắn ngủi
 - kanji: 医者
+  spelling: いしゃ
+  meaning: bác sĩ
 - kanji: 医学
+  spelling: いがく
+  meaning: y học
 - kanji: お皿
+  spelling: おさら
+  meaning: cái đĩa, cái dĩa
 - kanji: 血
+  spelling: ち
+  meaning: máu
 - kanji: 工事
+  spelling: こうじ
+  meaning: công trình, thi công
 - kanji: 工場
+  spelling: こうじょう
+  meaning: nhà máy, xưởng
 - kanji: 空
+  spelling: そら
+  meaning: bầu trời (そら)
 - kanji: 空港
+  spelling: くうこう
+  meaning: sân bay
 - kanji: 空気
+  spelling: くうき
+  meaning: không khí; bầu không khí
 - kanji: 試験
+  spelling: しけん
+  meaning: kỳ thi, bài kiểm tra; thử nghiệm
 - kanji: 試合
+  spelling: しあい
+  meaning: trận đấu
 - kanji: 試着
+  spelling: しちゃく
+  meaning: mặc thử
 - kanji: 時計
+  spelling: とけい
+  meaning: đồng hồ
 - kanji: 腕時計
+  spelling: うでどけい
+  meaning: đồng hồ đeo tay
 - kanji: 計画
+  spelling: けいかく
+  meaning: kế hoạch
 - kanji: 小説
+  spelling: しょうせつ
+  meaning: tiểu thuyết
 - kanji: 説明
+  spelling: せつめい
+  meaning: giải thích, thuyết minh
 - kanji: 説明会
+  spelling: せつめいかい
+  meaning: buổi giải thích, buổi giới thiệu
 - kanji: 説明書
+  spelling: せつめいしょ
+  meaning: bản hướng dẫn
 - kanji: 女性
+  spelling: じょせい
+  meaning: phụ nữ, nữ giới
 - kanji: 男性
+  spelling: だんせい
+  meaning: nam giới
 - kanji: 地図
+  spelling: ちず
+  meaning: bản đồ
 - kanji: 地下鉄
+  spelling: ちかてつ
+  meaning: tàu điện ngầm
 - kanji: 地面
+  spelling: じめん
+  meaning: mặt đất
 - kanji: 地震
+  spelling: じしん
+  meaning: động đất
 - kanji: 池
+  spelling: いけ
+  meaning: cái ao, hồ
 - kanji: 電池
+  spelling: でんち
+  meaning: pin
 - kanji: 公園
+  spelling: こうえん
+  meaning: công viên
 - kanji: 主人公
+  spelling: しゅじんこう
+  meaning: nhân vật chính
 - kanji: 広い
+  spelling: ひろい
+  meaning: rộng, rộng rãi
 - kanji: 去年
+  spelling: きょねん
+  meaning: năm ngoái
 - kanji: 運転
+  spelling: うんてん
+  meaning: lái (xe), vận hành
 - kanji: 自転車
+  spelling: じてんしゃ
+  meaning: xe đạp
 - kanji: 運転手
+  spelling: うんてんしゅ
+  meaning: tài xế
 - kanji: 遠い
+  spelling: とおい
+  meaning: xa
 - kanji: 動物園
+  spelling: どうぶつえん
+  meaning: vườn thú
 - kanji: 保育園
+  spelling: ほいくえん
+  meaning: nhà trẻ, trường mầm non
 - kanji: 台所
+  spelling: だいどころ
+  meaning: nhà bếp
 - kanji: 台風
+  spelling: たいふう
+  meaning: bão
 - kanji: 始める
+  spelling: はじめる
+  meaning: bắt đầu (làm gì)
 - kanji: 開始
+  spelling: かいし
+  meaning: bắt đầu, khai mạc
 - kanji: 政治
+  spelling: せいじ
+  meaning: chính trị
 - kanji: 正しい
+  spelling: ただしい
+  meaning: đúng, chính xác
 - kanji: お正月
+  spelling: おしょうがつ
+  meaning: Tết (dương lịch), năm mới
 - kanji: 王様
+  spelling: おうさま
+  meaning: nhà vua
 - kanji: お年玉
+  spelling: おとしだま
+  meaning: tiền mừng tuổi
 - kanji: 目玉焼き
+  spelling: めだまやき
+  meaning: trứng ốp la
 - kanji: 国
+  spelling: くに
+  meaning: đất nước, quốc gia; quê hương
 - kanji: 外国
+  spelling: がいこく
+  meaning: nước ngoài
 - kanji: 外国語
+  spelling: がいこくご
+  meaning: ngoại ngữ
 - kanji: 飼い主
+  spelling: かいぬし
+  meaning: chủ nuôi (thú cưng)
 - kanji: ご主人
+  spelling: ごしゅじん
+  meaning: chồng (của người khác); ông chủ
 - kanji: 住む
+  spelling: すむ
+  meaning: sống, cư trú
 - kanji: 住所
+  spelling: じゅうしょ
+  meaning: địa chỉ
 - kanji: 所
+  spelling: ところ
+  meaning: nơi, chỗ; lúc, đoạn
 - kanji: 近所
+  spelling: きんじょ
+  meaning: hàng xóm, khu vực lân cận
 - kanji: 近い
+  spelling: ちかい
+  meaning: gần
 - kanji: 辺
+  spelling: へん
+  meaning: vùng, khu vực
 - kanji: この辺
+  spelling: このへん
+  meaning: khu vực này, quanh đây
 - kanji: 切る
+  spelling: きる
+  meaning: cắt; ngắt, tắt; cúp (điện thoại)
 - kanji: 切符
+  spelling: きっぷ
+  meaning: vé (tàu, xe)
 - kanji: 切手
+  spelling: きって
+  meaning: tem
 - kanji: 親切
+  spelling: しんせつ
+  meaning: tử tế, tốt bụng
 - kanji: 大切
+  spelling: たいせつ
+  meaning: quan trọng, quý giá
 - kanji: 勉強
+  spelling: べんきょう
+  meaning: học tập; giảm giá (ở cửa hàng)
 - kanji: 今晩
+  spelling: こんばん
+  meaning: tối nay
 - kanji: 毎晩
+  spelling: まいばん
+  meaning: mỗi tối
 - kanji: 晩ご飯
+  spelling: ばんごはん
+  meaning: bữa tối
 - kanji: 色
+  spelling: いろ
+  meaning: màu sắc
 - kanji: 色んな
+  spelling: いろんな
+  meaning: nhiều loại, đủ kiểu
 - kanji: 発明
+  spelling: はつめい
+  meaning: phát minh
 - kanji: 発見
+  spelling: はっけん
+  meaning: phát hiện
 - kanji: 出発
+  spelling: しゅっぱつ
+  meaning: xuất phát, khởi hành
 - kanji: 発音
+  spelling: はつおん
+  meaning: phát âm
 - kanji: 発売
+  spelling: はつばい
+  meaning: phát hành, bán ra thị trường
 - kanji: 黄色
+  spelling: きいろ
+  meaning: màu vàng
 - kanji: 虫
+  spelling: むし
+  meaning: côn trùng, sâu bọ
 - kanji: 風
+  spelling: かぜ
+  meaning: gió (かぜ)
 - kanji: 風邪
+  spelling: かぜ
+  meaning: cảm lạnh, cảm cúm
 - kanji: 強い
+  spelling: つよい
+  meaning: mạnh, khỏe; giỏi
 - kanji: 漢字
+  spelling: かんじ
+  meaning: chữ Hán
 - kanji: 止む
+  spelling: やむ
+  meaning: tạnh, ngừng (mưa, gió)
 - kanji: 歩く
+  spelling: あるく
+  meaning: đi bộ
 - kanji: 歴史
+  spelling: れきし
+  meaning: lịch sử
 - kanji: 大使館
+  spelling: たいしかん
+  meaning: đại sứ quán
 - kanji: 使う
+  spelling: つかう
+  meaning: sử dụng, dùng
 - kanji: 使用
+  spelling: しよう
+  meaning: sử dụng
 - kanji: 化粧品
+  spelling: けしょうひん
+  meaning: mỹ phẩm
 - kanji: 電話番号
+  spelling: でんわばんごう
+  meaning: số điện thoại
 - kanji: 暗証番号
+  spelling: あんしょうばんごう
+  meaning: mã PIN, mật khẩu
 - kanji: 味
+  spelling: あじ
+  meaning: vị, hương vị
 - kanji: 意味
+  spelling: いみ
+  meaning: ý nghĩa
 - kanji: 興味
+  spelling: きょうみ
+  meaning: hứng thú, quan tâm
 - kanji: 研究
+  spelling: けんきゅう
+  meaning: nghiên cứu
 - kanji: 研究者
+  spelling: けんきゅうしゃ
+  meaning: nhà nghiên cứu
 - kanji: 丸
+  spelling: まる
+  meaning: hình tròn, vòng tròn; dấu tròn (đúng)
 - kanji: 谷
+  spelling: たに
+  meaning: thung lũng
 - kanji: 船
+  spelling: ふね
+  meaning: thuyền, tàu
 - kanji: 里芋
+  spelling: さといも
+  meaning: khoai sọ
 - kanji: 万里の長城
+  spelling: ばんりのちょうじょう
+  meaning: Vạn Lý Trường Thành
 - kanji: 料理
+  spelling: りょうり
+  meaning: món ăn; nấu ăn
 - kanji: 野菜
+  spelling: やさい
+  meaning: rau củ
 - kanji: 一番
+  spelling: いちばん
+  meaning: nhất, số một; lượt đầu tiên
 - kanji: 食料品
+  spelling: しょくりょうひん
+  meaning: thực phẩm
 - kanji: 奥さん
+  spelling: おくさん
+  meaning: vợ (của người khác), bà nhà
 - kanji: 鳥
+  spelling: とり
+  meaning: chim; gà
 - kanji: 島
+  spelling: しま
+  meaning: đảo
 - kanji: 不便
+  spelling: ふべん
+  meaning: bất tiện
 - kanji: 便利
+  spelling: べんり
+  meaning: tiện lợi
 - kanji: 係の人
+  spelling: かかりのひと
+  meaning: người phụ trách
 - kanji: 宿題
+  spelling: しゅくだい
+  meaning: bài tập về nhà
 - kanji: 私
+  spelling: わたし
+  meaning: tôi
 - kanji: 教科書
+  spelling: きょうかしょ
+  meaning: sách giáo khoa
 - kanji: 顔
+  spelling: かお
+  meaning: mặt, khuôn mặt; vẻ mặt
 - kanji: 問題
+  spelling: もんだい
+  meaning: vấn đề; câu hỏi, đề bài
 - kanji: 食べ放題
+  spelling: たべほうだい
+  meaning: ăn thỏa thích (buffet)
 - kanji: 速い
+  spelling: はやい
+  meaning: nhanh (tốc độ)
 - kanji: 通う
+  spelling: かよう
+  meaning: đi lại thường xuyên (đi học, đi làm)
 - kanji: 先週
+  spelling: せんしゅう
+  meaning: tuần trước
 - kanji: 今週
+  spelling: こんしゅう
+  meaning: tuần này
 - kanji: 来週
+  spelling: らいしゅう
+  meaning: tuần sau
 - kanji: 週末
+  spelling: しゅうまつ
+  meaning: cuối tuần
 - kanji: 再来週
+  spelling: さらいしゅう
+  meaning: tuần sau nữa
 - kanji: 夫
+  spelling: おっと
+  meaning: chồng (của mình)
 - kanji: 大丈夫
+  spelling: だいじょうぶ
+  meaning: không sao, ổn; chắc chắn
 - kanji: 妹
+  spelling: いもうと
+  meaning: em gái (của mình)
 - kanji: 妹さん
+  spelling: いもうとさん
+  meaning: em gái (của người khác)
 - kanji: 姉妹
+  spelling: しまい
+  meaning: chị em gái
 - kanji: 姉
+  spelling: あね
+  meaning: chị gái (của mình)
 - kanji: お姉さん
+  spelling: おねえさん
+  meaning: chị gái (của người khác); chị
 - kanji: 妻
+  spelling: つま
+  meaning: vợ (của mình)
 - kanji: 天気
+  spelling: てんき
+  meaning: thời tiết
 - kanji: 天気予報
+  spelling: てんきよほう
+  meaning: dự báo thời tiết
 - kanji: 送る
+  spelling: おくる
+  meaning: gửi; tiễn; trải qua (cuộc sống)
 - kanji: 弟
+  spelling: おとうと
+  meaning: em trai (của mình)
 - kanji: 弟さん
+  spelling: おとうとさん
+  meaning: em trai (của người khác)
 - kanji: 兄弟
+  spelling: きょうだい
+  meaning: anh em, anh chị em
 - kanji: 引き出し
+  spelling: ひきだし
+  meaning: ngăn kéo; việc rút (tiền)
 - kanji: 弱い
+  spelling: よわい
+  meaning: yếu, kém
 - kanji: 考える
+  spelling: かんがえる
+  meaning: suy nghĩ, cân nhắc
 - kanji: 都合
+  spelling: つごう
+  meaning: hoàn cảnh, sự thuận tiện (thời gian)
 - kanji: 都会
+  spelling: とかい
+  meaning: thành phố lớn, đô thị
 - kanji: 暑い
+  spelling: あつい
+  meaning: nóng (thời tiết)
 - kanji: 開く
+  spelling: あく・ひらく
+  meaning: mở ra (あく); mở, khai mạc (ひらく)
 - kanji: 開ける
+  spelling: あける
+  meaning: mở (cửa, hộp)
 - kanji: 開催
-- kanji: 閉まりる
+  spelling: かいさい
+  meaning: tổ chức (sự kiện)
+- kanji: 閉まる
+  spelling: しまる
+  meaning: đóng lại (cửa tự đóng)
 - kanji: 閉める
+  spelling: しめる
+  meaning: đóng (cửa)
 - kanji: 閉じる
+  spelling: とじる
+  meaning: đóng, nhắm (mắt, sách)
 - kanji: 質問
+  spelling: しつもん
+  meaning: câu hỏi, đặt câu hỏi
 - kanji: 貸す
+  spelling: かす
+  meaning: cho mượn, cho thuê
 - kanji: 社員
+  spelling: しゃいん
+  meaning: nhân viên công ty
 - kanji: 店員
+  spelling: てんいん
+  meaning: nhân viên cửa hàng
 - kanji: 駅員
+  spelling: えきいん
+  meaning: nhân viên nhà ga
 - kanji: 会社員
+  spelling: かいしゃいん
+  meaning: nhân viên công ty, người đi làm
 - kanji: 店
+  spelling: みせ
+  meaning: cửa hàng, quán
 - kanji: 店長
+  spelling: てんちょう
+  meaning: cửa hàng trưởng
 - kanji: 喫茶店
+  spelling: きっさてん
+  meaning: quán cà phê
 - kanji: 〜度
+  spelling: 〜ど
+  meaning: ~ lần; ~ độ
 - kanji: 今度
+  spelling: こんど
+  meaning: lần này; lần tới
 - kanji: 何度も
+  spelling: なんども
+  meaning: nhiều lần
 - kanji: 黒
+  spelling: くろ
+  meaning: màu đen
 - kanji: 黒い
+  spelling: くろい
+  meaning: đen
 - kanji: 真っ黒
+  spelling: まっくろ
+  meaning: đen kịt, đen thui
 - kanji: 点
+  spelling: てん
+  meaning: điểm (số); dấu chấm; điểm (quan điểm)
 - kanji: 声
+  spelling: こえ
+  meaning: giọng nói, tiếng
 - kanji: 音声
+  spelling: おんせい
+  meaning: âm thanh, giọng nói
 - kanji: 仕事
+  spelling: しごと
+  meaning: công việc
 - kanji: 天才
+  spelling: てんさい
+  meaning: thiên tài
 - kanji: 才能
+  spelling: さいのう
+  meaning: tài năng
 - kanji: 事務所
+  spelling: じむしょ
+  meaning: văn phòng
 - kanji: 事故
+  spelling: じこ
+  meaning: tai nạn, sự cố
 - kanji: 火事
+  spelling: かじ
+  meaning: hỏa hoạn
 - kanji: 大事
+  spelling: だいじ
+  meaning: quan trọng, quý giá
 - kanji: 予習
+  spelling: よしゅう
+  meaning: chuẩn bị bài trước
 - kanji: 服
+  spelling: ふく
+  meaning: quần áo
 - kanji: 洋服
+  spelling: ようふく
+  meaning: quần áo kiểu Tây
 - kanji: 指
+  spelling: ゆび
+  meaning: ngón tay
 - kanji: 指輪
+  spelling: ゆびわ
+  meaning: nhẫn
 - kanji: 押す
+  spelling: おす
+  meaning: ấn, đẩy; đóng (dấu)
 - kanji: 洋食
+  spelling: ようしょく
+  meaning: món ăn Tây
 - kanji: 遅い
+  spelling: おそい
+  meaning: chậm; muộn
 - kanji: 遅延
+  spelling: ちえん
+  meaning: chậm trễ, trễ giờ
 - kanji: お客様
+  spelling: おきゃくさま
+  meaning: quý khách
 - kanji: 奥様
+  spelling: おくさま
+  meaning: phu nhân (kính ngữ)
 - kanji: 様子
+  spelling: ようす
+  meaning: tình hình, dáng vẻ
 - kanji: 着る
+  spelling: きる
+  meaning: mặc (áo)
 - kanji: 着物
+  spelling: きもの
+  meaning: kimono; quần áo
 - kanji: 上着
+  spelling: うわぎ
+  meaning: áo khoác, áo ngoài
