@@ -6124,7 +6124,7 @@
   meaning: quan trọng, quý giá
 - kanji: 勉強
   spelling: べんきょう
-  meaning: học tập; giảm giá (ở cửa hàng)
+  meaning: học tập
 - kanji: 今晩
   spelling: こんばん
   meaning: tối nay
@@ -6497,3 +6497,405 @@
 - kanji: 上着
   spelling: うわぎ
   meaning: áo khoác, áo ngoài
+- kanji: 有名
+  spelling: ゆうめい
+  meaning: nổi tiếng
+- kanji: 有名人
+  spelling: ゆうめいじん
+  meaning: người nổi tiếng
+- kanji: 有休
+  spelling: ゆうきゅう
+  meaning: nghỉ phép có lương
+- kanji: 教育
+  spelling: きょういく
+  meaning: giáo dục
+- kanji: 体育
+  spelling: たいいく
+  meaning: thể dục, môn thể dục
+- kanji: 教室
+  spelling: きょうしつ
+  meaning: phòng học, lớp học
+- kanji: 数学
+  spelling: すうがく
+  meaning: toán học
+- kanji: 楽しい
+  spelling: たのしい
+  meaning: vui, thú vị
+- kanji: 楽しみ
+  spelling: たのしみ
+  meaning: niềm vui, sự mong chờ; thú vui
+- kanji: 楽しむ
+  spelling: たのしむ
+  meaning: tận hưởng, vui thú
+- kanji: 音楽
+  spelling: おんがく
+  meaning: âm nhạc
+- kanji: 薬
+  spelling: くすり
+  meaning: thuốc
+- kanji: 目薬
+  spelling: めぐすり
+  meaning: thuốc nhỏ mắt
+- kanji: 日記
+  spelling: にっき
+  meaning: nhật ký
+- kanji: 起きる
+  spelling: おきる
+  meaning: thức dậy; xảy ra
+- kanji: 起こす
+  spelling: おこす
+  meaning: đánh thức; gây ra; đỡ dậy
+- kanji: 早起き
+  spelling: はやおき
+  meaning: dậy sớm
+- kanji: 港
+  spelling: みなと
+  meaning: cảng
+- kanji: 赤
+  spelling: あか
+  meaning: màu đỏ
+- kanji: 赤い
+  spelling: あかい
+  meaning: đỏ
+- kanji: 赤ちゃん
+  spelling: あかちゃん
+  meaning: em bé, trẻ sơ sinh
+- kanji: 走る
+  spelling: はしる
+  meaning: chạy
+- kanji: 場所
+  spelling: ばしょ
+  meaning: nơi, địa điểm
+- kanji: 売り場
+  spelling: うりば
+  meaning: quầy bán hàng
+- kanji: 乗り場
+  spelling: のりば
+  meaning: bến, nơi lên xe
+- kanji: 休憩室
+  spelling: きゅうけいしつ
+  meaning: phòng nghỉ
+- kanji: 会議室
+  spelling: かいぎしつ
+  meaning: phòng họp
+- kanji: 部屋
+  spelling: へや
+  meaning: phòng
+- kanji: 本屋
+  spelling: ほんや
+  meaning: hiệu sách
+- kanji: ラーメン屋
+  spelling: らーめんや
+  meaning: quán ramen
+- kanji: 電気屋
+  spelling: でんきや
+  meaning: cửa hàng điện máy
+- kanji: 屋上
+  spelling: おくじょう
+  meaning: sân thượng, nóc nhà
+- kanji: 食堂
+  spelling: しょくどう
+  meaning: nhà ăn, quán ăn
+- kanji: 病院
+  spelling: びょういん
+  meaning: bệnh viện
+- kanji: 大学院
+  spelling: だいがくいん
+  meaning: cao học, trường sau đại học
+- kanji: 降りる
+  spelling: おりる
+  meaning: xuống (xe, tàu)
+- kanji: 降る
+  spelling: ふる
+  meaning: rơi (mưa, tuyết)
+- kanji: 全部
+  spelling: ぜんぶ
+  meaning: toàn bộ, tất cả
+- kanji: 部長
+  spelling: ぶちょう
+  meaning: trưởng phòng, trưởng bộ phận
+- kanji: 反対
+  spelling: はんたい
+  meaning: phản đối; ngược lại, đối diện
+- kanji: 文
+  spelling: ぶん
+  meaning: câu, văn bản
+- kanji: 作文
+  spelling: さくぶん
+  meaning: bài văn, viết văn
+- kanji: 論文
+  spelling: ろんぶん
+  meaning: luận văn, bài báo khoa học
+- kanji: 経済
+  spelling: けいざい
+  meaning: kinh tế
+- kanji: 糸
+  spelling: いと
+  meaning: sợi chỉ, sợi dây
+- kanji: 毛糸
+  spelling: けいと
+  meaning: len, sợi len
+- kanji: 緑
+  spelling: みどり
+  meaning: màu xanh lá; cây xanh
+- kanji: 経験
+  spelling: けいけん
+  meaning: kinh nghiệm, trải nghiệm
+- kanji: 紙
+  spelling: かみ
+  meaning: giấy
+- kanji: 手紙
+  spelling: てがみ
+  meaning: thư
+- kanji: 折り紙
+  spelling: おりがみ
+  meaning: gấp giấy origami
+- kanji: 申し込み用紙
+  spelling: もうしこみようし
+  meaning: đơn đăng ký
+- kanji: 細い
+  spelling: ほそい
+  meaning: mảnh, nhỏ, thon
+- kanji: 練習
+  spelling: れんしゅう
+  meaning: luyện tập
+- kanji: 羽
+  spelling: はね
+  meaning: lông vũ; cánh
+- kanji: 習う
+  spelling: ならう
+  meaning: học (từ ai đó)
+- kanji: 駅
+  spelling: えき
+  meaning: nhà ga
+- kanji: 駅前
+  spelling: えきまえ
+  meaning: trước nhà ga
+- kanji: 作る
+  spelling: つくる
+  meaning: làm, chế tạo, nấu
+- kanji: 作家
+  spelling: さっか
+  meaning: tác giả, nhà văn
+- kanji: 低い
+  spelling: ひくい
+  meaning: thấp
+- kanji: 夜
+  spelling: よる
+  meaning: ban đêm, buổi tối
+- kanji: 今夜
+  spelling: こんや
+  meaning: đêm nay, tối nay
+- kanji: 夜行バス
+  spelling: やこうばす
+  meaning: xe buýt đêm
+- kanji: 家
+  spelling: いえ・うち
+  meaning: nhà (いえ là ngôi nhà; うち là nhà mình, gia đình)
+- kanji: 家族
+  spelling: かぞく
+  meaning: gia đình
+- kanji: お宅
+  spelling: おたく
+  meaning: nhà (của người khác)
+- kanji: 旅行客
+  spelling: りょこうきゃく
+  meaning: khách du lịch
+- kanji: 旅館
+  spelling: りょかん
+  meaning: nhà trọ kiểu Nhật
+- kanji: 特に
+  spelling: とくに
+  meaning: đặc biệt, nhất là
+- kanji: 特別
+  spelling: とくべつ
+  meaning: đặc biệt
+- kanji: 特急
+  spelling: とっきゅう
+  meaning: tàu tốc hành đặc biệt
+- kanji: 持つ
+  spelling: もつ
+  meaning: cầm, mang; có, sở hữu; giữ được (lâu bền)
+- kanji: 持ち運ぶ
+  spelling: もちはこぶ
+  meaning: mang theo, vận chuyển
+- kanji: 気持ち
+  spelling: きもち
+  meaning: cảm giác, tâm trạng
+- kanji: お金持ち
+  spelling: おかねもち
+  meaning: người giàu
+- kanji: 本当
+  spelling: ほんとう
+  meaning: thật, sự thật
+- kanji: お弁当
+  spelling: おべんとう
+  meaning: cơm hộp
+- kanji: 急ぐ
+  spelling: いそぐ
+  meaning: vội, gấp rút
+- kanji: 急行
+  spelling: きゅうこう
+  meaning: tàu tốc hành; đi gấp
+- kanji: 救急車
+  spelling: きゅうきゅうしゃ
+  meaning: xe cấp cứu
+- kanji: 竹
+  spelling: たけ
+  meaning: tre, trúc
+- kanji: 答え
+  spelling: こたえ
+  meaning: câu trả lời, đáp án
+- kanji: 答える
+  spelling: こたえる
+  meaning: trả lời
+- kanji: 映画
+  spelling: えいが
+  meaning: phim
+- kanji: 映画館
+  spelling: えいがかん
+  meaning: rạp chiếu phim
+- kanji: 英語
+  spelling: えいご
+  meaning: tiếng Anh
+- kanji: 青
+  spelling: あお
+  meaning: màu xanh (dương)
+- kanji: 青い
+  spelling: あおい
+  meaning: xanh (dương); non nớt
+- kanji: 晴れ
+  spelling: はれ
+  meaning: trời nắng, trời quang
+- kanji: 晴れる
+  spelling: はれる
+  meaning: quang đãng, tạnh
+- kanji: 静か
+  spelling: しずか
+  meaning: yên tĩnh
+- kanji: 〜市
+  spelling: 〜し
+  meaning: thành phố ~
+- kanji: 世界
+  spelling: せかい
+  meaning: thế giới
+- kanji: 世界中
+  spelling: せかいじゅう
+  meaning: khắp thế giới
+- kanji: 世話
+  spelling: せわ
+  meaning: chăm sóc, giúp đỡ
+- kanji: 写真
+  spelling: しゃしん
+  meaning: ảnh, bức ảnh
+- kanji: 千葉県
+  spelling: ちばけん
+  meaning: tỉnh Chiba
+- kanji: 真ん中
+  spelling: まんなか
+  meaning: chính giữa
+- kanji: 真っ暗
+  spelling: まっくら
+  meaning: tối đen, tối om
+- kanji: 真面目
+  spelling: まじめ
+  meaning: nghiêm túc, chăm chỉ
+- kanji: 置く
+  spelling: おく
+  meaning: đặt, để
+- kanji: 眠い
+  spelling: ねむい
+  meaning: buồn ngủ
+- kanji: 冬
+  spelling: ふゆ
+  meaning: mùa đông
+- kanji: 冬休み
+  spelling: ふゆやすみ
+  meaning: kỳ nghỉ đông
+- kanji: 終わる
+  spelling: おわる
+  meaning: kết thúc, xong
+- kanji: 寒い
+  spelling: さむい
+  meaning: lạnh (thời tiết)
+- kanji: 夏
+  spelling: なつ
+  meaning: mùa hè
+- kanji: 夏休み
+  spelling: なつやすみ
+  meaning: kỳ nghỉ hè
+- kanji: 道
+  spelling: みち
+  meaning: con đường; cách, lối
+- kanji: 道具
+  spelling: どうぐ
+  meaning: dụng cụ
+- kanji: 水道
+  spelling: すいどう
+  meaning: hệ thống nước, đường ống nước
+- kanji: 茶道
+  spelling: さどう
+  meaning: trà đạo
+- kanji: 春
+  spelling: はる
+  meaning: mùa xuân
+- kanji: 昼
+  spelling: ひる
+  meaning: buổi trưa, ban ngày
+- kanji: 昼ご飯
+  spelling: ひるごはん
+  meaning: bữa trưa
+- kanji: 昼寝
+  spelling: ひるね
+  meaning: ngủ trưa
+- kanji: 星
+  spelling: ほし
+  meaning: ngôi sao
+- kanji: 村
+  spelling: むら
+  meaning: làng
+- kanji: 大阪府
+  spelling: おおさかふ
+  meaning: phủ Osaka
+- kanji: 区
+  spelling: く
+  meaning: quận, khu
+- kanji: 図
+  spelling: ず
+  meaning: hình vẽ, sơ đồ, biểu đồ
+- kanji: 図書館
+  spelling: としょかん
+  meaning: thư viện
+- kanji: 進学
+  spelling: しんがく
+  meaning: học lên cao
+- kanji: 集める
+  spelling: あつめる
+  meaning: thu thập, tập hợp
+- kanji: 何曜日
+  spelling: なんようび
+  meaning: thứ mấy
+- kanji: 営業する
+  spelling: えいぎょうする
+  meaning: kinh doanh, mở cửa buôn bán
+- kanji: 麦
+  spelling: むぎ
+  meaning: lúa mì, lúa mạch
+- kanji: 乗る
+  spelling: のる
+  meaning: lên, đi (xe)
+- kanji: 乗り換える
+  spelling: のりかえる
+  meaning: đổi (tàu, xe), chuyển tuyến
+- kanji: 以上
+  spelling: いじょう
+  meaning: trở lên, hơn; kết thúc
+- kanji: 以内
+  spelling: いない
+  meaning: trong vòng, trong khoảng
+- kanji: 以下
+  spelling: いか
+  meaning: trở xuống, dưới; sau đây
+- kanji: 以外
+  spelling: いがい
+  meaning: ngoài ra, ngoại trừ
