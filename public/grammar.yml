@@ -572,7 +572,7 @@
   example:
     - 国にとって若者は貴重な財産である。
 - formula: 〜に対して
-  structure: (1)N1 + にとって・に対し（は/も/のN2）・に対するN2/(2)Thể thường・Nな/Nである + のに対し（て）・Nに対して
+  structure: (1)N1 + に対し（は/も/のN2）・に対するN2/(2)Thể thường・Nな/Nである + のに対し（て）・Nに対して
   meaning: (1)Đối với N1/Cho N1 (hành động, cảm xúc hướng tới N1)/(2)Trái với/So với N thì ~
   example:
     - 彼は女に対していつも優しいです。
@@ -585,7 +585,7 @@
     - 太陽が昇るに従って、気温も高くなる。
 - formula: 〜によって
   structure: (1)(2)N・Vること + に + よって・よる・よるN/(3)Nによって
-  meaning: (1)Bằng, thông qua N/(2)Cùng với N thì ~/(2)(N2) Vì/do N1 (báo chí, thông báo)/(3) Tuỳ vào, tuỳ theo N
+  meaning: (1)Bằng, thông qua N/(2)(N2) Vì/do N1 (báo chí, thông báo)/(3) Tuỳ vào, tuỳ theo N
   example:
     - インターネットによって、さまざまな情報を得ることができる。
     - 大雪によって、電車が止まりました。
