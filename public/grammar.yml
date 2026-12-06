@@ -676,3 +676,27 @@
   meaning: Vì, Để V thì chết luôn, ,không được, nên phải ~
   example:
     - 遅れてはいけないので、早めに家を出ます。
+- formula: 〜かねる・〜かねない
+  structure: Vます(bỏ ます) + かねる・かねない
+  meaning: (かねる) Khó/Không thể V (dùng khi từ chối lịch sự)/(かねない) Có thể sẽ V (điều không tốt)
+  example:
+    - その件については、私一人では判断しかねます。
+    - そんな運転をしていると、事故を起こしかねない。
+- formula: 〜がたい
+  structure: Vます(bỏ ます) + がたい
+  meaning: Khó mà V (về mặt tình cảm/suy nghĩ, không thể làm dù muốn)
+  example:
+    - 彼が嘘をついたとは信じがたい。
+- formula: 〜っこない
+  structure: Vます(bỏ ます) + っこない
+  meaning: Chắc chắn không V đâu, không thể nào V (nhấn mạnh, văn nói)
+  example:
+    - こんなに難しい問題、私には解けっこない。
+- formula: 〜っぽい
+  structure: (1) N + っぽい/(2) Vます(bỏ ます) + っぽい/(3) A(い)(bỏ い)・A(な) + っぽい
+  meaning: (1) Có vẻ như, giống như N/(2) Dễ V, hay V (thường là điều không tốt)/(3) Hơi nhiều ~, có chút ~, thiên về ~
+  example:
+    - あの子は大人っぽい。
+    - 最近、忘れっぽくなった。
+    - このスープは水っぽくて、味が薄い。
+
