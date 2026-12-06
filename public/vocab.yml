@@ -7016,7 +7016,7 @@
 - kanji: （お）風呂
   spelling: （お）ふろ
   meaning: bồn tắm, phòng tắm
-- kanji: ひも
+- kanji: 紐
   spelling: ひも
   meaning: dây, sợi dây
 - kanji: コンセント
@@ -7118,3 +7118,237 @@
 - kanji: だって
   spelling: だって
   meaning: vì, nhưng mà (biện hộ)
+- kanji: 流れ
+  spelling: ながれ
+  meaning: dòng chảy, xu hướng
+- kanji: 退屈
+  spelling: たいくつ
+  meaning: chán, tẻ nhạt
+- kanji: 高価
+  spelling: こうか
+  meaning: giá cao, đắt tiền
+- kanji: 物価
+  spelling: ぶっか
+  meaning: vật giá
+- kanji: 停車
+  spelling: ていしゃ
+  meaning: dừng xe
+- kanji: 停電
+  spelling: ていでん
+  meaning: mất điện
+- kanji: バス停
+  spelling: バスてい
+  meaning: trạm xe buýt
+- kanji: 場面
+  spelling: ばめん
+  meaning: cảnh, tình huống
+- kanji: 方面
+  spelling: ほうめん
+  meaning: hướng, khu vực
+- kanji: 玄関
+  spelling: げんかん
+  meaning: cửa ra vào, sảnh vào
+- kanji: 曲
+  spelling: きょく
+  meaning: bản nhạc, ca khúc
+- kanji: 本人
+  spelling: ほんにん
+  meaning: chính người đó, bản thân
+- kanji: 仲間
+  spelling: なかま
+  meaning: bạn bè, đồng đội
+- kanji: 一晩
+  spelling: ひとばん
+  meaning: một đêm
+- kanji: 広場
+  spelling: ひろば
+  meaning: quảng trường
+- kanji: 封筒
+  spelling: ふうとう
+  meaning: phong bì
+- kanji: 蓋
+  spelling: ふた
+  meaning: nắp, vung
+- kanji: 物理
+  spelling: ぶつり
+  meaning: vật lý
+- kanji: 米国
+  spelling: べいこく
+  meaning: nước Mỹ
+- kanji: 本部
+  spelling: ほんぶ
+  meaning: trụ sở chính
+- kanji: 国産
+  spelling: こくさん
+  meaning: sản xuất trong nước
+- kanji: 秘書
+  spelling: ひしょ
+  meaning: thư ký
+- kanji: 革製
+  spelling: かわせい
+  meaning: làm bằng da
+- kanji: 文献
+  spelling: ぶんけん
+  meaning: văn hiến, tài liệu
+- kanji: 文房具
+  spelling: ぶんぼうぐ
+  meaning: văn phòng phẩm
+- kanji: 歩道橋
+  spelling: ほどうきょう
+  meaning: cầu vượt cho người đi bộ
+- kanji: 宝石
+  spelling: ほうせき
+  meaning: đá quý
+- kanji: 舞台
+  spelling: ぶたい
+  meaning: sân khấu
+- kanji: お見舞い
+  spelling: おみまい
+  meaning: thăm bệnh, thăm hỏi
+- kanji: やる気
+  spelling: やるき
+  meaning: động lực, hứng thú làm việc
+- kanji: おかわり
+  spelling: おかわり
+  meaning: đồ gọi thêm (cơm thêm, nước thêm,...)
+- kanji: 坊っちゃん
+  spelling: ぼっちゃん
+  meaning: công tử, thiếu gia
+- kanji: スキー
+  spelling: スキー
+  meaning: trượt tuyết
+- kanji: スケート
+  spelling: スケート
+  meaning: trượt băng
+- kanji: テニスコート
+  spelling: テニスコート
+  meaning: sân tennis
+- kanji: ドライブ
+  spelling: ドライブ
+  meaning: lái xe đi chơi
+- kanji: ランニング
+  spelling: ランニング
+  meaning: chạy bộ
+- kanji: キャンプ
+  spelling: キャンプ
+  meaning: cắm trại
+- kanji: グラウンド
+  spelling: グラウンド
+  meaning: sân vận động, sân bãi ngoài trời
+- kanji: クリーニング
+  spelling: クリーニング
+  meaning: giặt là, giặt khô
+- kanji: バッグ
+  spelling: バッグ
+  meaning: túi xách
+- kanji: ハンドバッグ
+  spelling: ハンドバッグ
+  meaning: túi xách tay
+- kanji: アレルギー
+  spelling: アレルギー
+  meaning: dị ứng
+- kanji: ケース
+  spelling: ケース
+  meaning: hộp, ốp, trường hợp
+- kanji: アンテナ
+  spelling: アンテナ
+  meaning: ăng-ten
+- kanji: パーセント
+  spelling: パーセント
+  meaning: phần trăm
+- kanji: ウイルス
+  spelling: ウイルス
+  meaning: vi-rút
+- kanji: エネルギー
+  spelling: エネルギー
+  meaning: năng lượng
+- kanji: 無関心
+  spelling: むかんしん
+  meaning: thờ ơ, không quan tâm
+- kanji: 真っ〜
+  spelling: まっ〜
+  meaning: rất ~, hoàn toàn ~ (真っ赤 = đỏ rực)
+- kanji: 〜作
+  spelling: 〜さく
+  meaning: tác phẩm ~
+- kanji: 〜場
+  spelling: 〜じょう
+  meaning: nơi ~, sân ~
+- kanji: 〜長
+  spelling: 〜ちょう
+  meaning: trưởng ~
+- kanji: 〜者
+  spelling: 〜しゃ
+  meaning: người ~
+- kanji: 〜人
+  spelling: 〜じん・〜にん
+  meaning: người ~
+- kanji: 〜日
+  spelling: 〜び
+  meaning: ngày ~
+- kanji: 〜料
+  spelling: 〜りょう
+  meaning: phí ~
+- kanji: 無〜
+  spelling: む〜
+  meaning: không ~, vô ~
+- kanji: 噛む
+  spelling: かむ
+  meaning: cắn, nhai
+- kanji: 飛ぶ
+  spelling: とぶ
+  meaning: bay; bắn ra; biến mấy, (tiền) bay sạch
+- kanji: 飛ばす
+  spelling: とばす
+  meaning: làm bay; phóng; bỏ qua
+- kanji: 変わる
+  spelling: かわる
+  meaning: thay đổi; (người) khác biệt
+- kanji: 関わる
+  spelling: かかわる
+  meaning: liên quan, dính líu
+- kanji: 曲がる
+  spelling: まがる
+  meaning: rẽ; cong; chênh, lệch
+- kanji: 曲げる
+  spelling: まげる
+  meaning: bẻ cong, uốn; thay đổi (suy nghĩ, ý kiến,...); bóp méo (sự thật)
+- kanji: 広げる
+  spelling: ひろげる
+  meaning: mở rộng, trải ra
+- kanji: 発言
+  spelling: はつげん
+  meaning: phát biểu
+- kanji: 筆記
+  spelling: ひっき
+  meaning: ghi chép
+- kanji: 合図
+  spelling: あいず
+  meaning: ra hiệu, tín hiệu
+- kanji: 徹夜
+  spelling: てつや
+  meaning: thức trắng đêm
+- kanji: 保護
+  spelling: ほご
+  meaning: bảo vệ, bảo hộ
+- kanji: 面会
+  spelling: めんかい
+  meaning: gặp mặt, thăm, viếng
+- kanji: 無視
+  spelling: むし
+  meaning: phớt lờ, bỏ qua
+- kanji: 無駄遣い
+  spelling: むだづかい
+  meaning: tiêu xài lãng phí
+- kanji: ジョギング
+  spelling: ジョギング
+  meaning: chạy bộ
+- kanji: トレーニング
+  spelling: トレーニング
+  meaning: tập luyện
+- kanji: サイン
+  spelling: サイン
+  meaning: chữ ký, dấu hiệu
+- kanji: いつでも
+  spelling: いつでも
+  meaning: lúc nào cũng
