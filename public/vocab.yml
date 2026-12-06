@@ -1456,7 +1456,7 @@
   spelling: きげん
   meaning: thời hạn
 - spelling: かける
-  meaning: treo, gọi (điện), đeo, bắt đầu (掛ける・懸ける)
+  meaning: treo, gọi (điện), đeo (kính), bắt đầu (掛ける・懸ける)
 - kanji: 予測
   spelling: よそく
   meaning: dự đoán
@@ -1486,7 +1486,7 @@
   meaning: khói
 - kanji: 取る
   spelling: とる
-  meaning: lấy
+  meaning: lấy; tháo bỏ
 - kanji: 進む
   spelling: すすむ
   meaning: tiến lên
@@ -2529,7 +2529,7 @@
   meaning: vừa đúng, vừa vặn; vừa mới
 - kanji: ちゃんと
   spelling: ちゃんと
-  meaning: đàng hoàng, chỉnh tề; đúng mực
+  meaning: đàng hoàng, chỉnh tề; đúng mực; đầy đủ
 - kanji: つい
   spelling: つい
   meaning: lỡ (làm gì); vừa mới (ついさっき)
@@ -4944,7 +4944,8 @@
 - kanji: 蒸し暑い
   spelling: むしあつい
   meaning: oi bức, nóng ẩm
-- spelling: もったいない
+- kanji: 勿体無い
+  spelling: もったいない
   meaning: lãng phí, tiếc
 - kanji: 情けない
   spelling: なさけない
@@ -7117,7 +7118,7 @@
   meaning: vứt bỏ
 - kanji: だって
   spelling: だって
-  meaning: vì, nhưng mà (biện hộ)
+  meaning: bởi vì
 - kanji: 流れ
   spelling: ながれ
   meaning: dòng chảy, xu hướng
@@ -7144,7 +7145,7 @@
   meaning: cảnh, tình huống
 - kanji: 方面
   spelling: ほうめん
-  meaning: hướng, khu vực
+  meaning: phương diện, khu vực, lĩnh vực
 - kanji: 玄関
   spelling: げんかん
   meaning: cửa ra vào, sảnh vào
@@ -7297,7 +7298,7 @@
   meaning: cắn, nhai
 - kanji: 飛ぶ
   spelling: とぶ
-  meaning: bay; bắn ra; biến mấy, (tiền) bay sạch
+  meaning: bay; bắn ra; biến mất, (tiền) bay sạch
 - kanji: 飛ばす
   spelling: とばす
   meaning: làm bay; phóng; bỏ qua
@@ -7352,3 +7353,216 @@
 - kanji: いつでも
   spelling: いつでも
   meaning: lúc nào cũng
+- kanji: 飾る
+  spelling: かざる
+  meaning: trang trí
+- kanji: 植わる
+  spelling: うわる
+  meaning: được trồng
+- kanji: 並べる
+  spelling: ならべる
+  meaning: xếp, bày
+- kanji: 変える
+  spelling: かえる
+  meaning: thay đổi
+- kanji: そのままで
+  spelling: そのままで
+  meaning: cứ để nguyên như vậy
+- kanji: っけ
+  spelling: っけ
+  meaning: nhỉ, nhớ không (nhớ lại điều đã quên)
+- kanji: 子
+  spelling: こ
+  meaning: đứa trẻ, con
+- kanji: 絵本
+  spelling: えほん
+  meaning: sách tranh
+- kanji: メイド
+  spelling: メイド
+  meaning: hầu gái
+- kanji: ドラッグストア
+  spelling: ドラッグストア
+  meaning: hiệu thuốc
+- kanji: 見つける
+  spelling: みつける
+  meaning: tìm thấy, phát hiện
+- kanji: 入れる・淹れる
+  spelling: いれる
+  meaning: cho vào; pha (trà, cà phê)
+- kanji: ねえ
+  spelling: ねえ
+  meaning: này, nè
+- kanji: 後で
+  spelling: あとで
+  meaning: sau, lát nữa
+- kanji: もしかして
+  spelling: もしかして
+  meaning: có lẽ nào, chẳng lẽ
+- kanji: 茶色
+  spelling: ちゃいろ
+  meaning: màu nâu
+- kanji: お年寄り
+  spelling: おとしより
+  meaning: người già
+- kanji: 帽子
+  spelling: ぼうし
+  meaning: mũ
+- kanji: 靴
+  spelling: くつ
+  meaning: giày
+- kanji: 靴下
+  spelling: くつした
+  meaning: tất
+- kanji: ネックレス
+  spelling: ネックレス
+  meaning: dây chuyền
+- kanji: ピアス
+  spelling: ピアス
+  meaning: khuyên tai
+- kanji: 外す
+  spelling: はずす
+  meaning: tháo, gỡ ra
+- kanji: 履く
+  spelling: はく
+  meaning: mang, đi (giày, tất, quần)
+- kanji: 被る
+  spelling: かぶる
+  meaning: đội (mũ)
+- kanji: つける
+  spelling: つける
+  meaning: đeo (trang sức)
+- kanji: 音
+  spelling: おと
+  meaning: âm thanh
+- kanji: 匂い
+  spelling: におい
+  meaning: mùi
+- kanji: 感じ
+  spelling: かんじ
+  meaning: cảm giác, ấn tượng
+- kanji: 石
+  spelling: いし
+  meaning: đá
+- kanji: 花火
+  spelling: はなび
+  meaning: pháo hoa
+- kanji: 背中
+  spelling: せなか
+  meaning: lưng
+- kanji: 川
+  spelling: かわ
+  meaning: sông
+- kanji: 変
+  spelling: へん
+  meaning: lạ, kỳ quặc
+- kanji: 聞こえる
+  spelling: きこえる
+  meaning: nghe thấy
+- kanji: 見える
+  spelling: みえる
+  meaning: nhìn thấy
+- kanji: どうぞ、あがってください
+  spelling: どうぞ、あがってください
+  meaning: mời vào
+- kanji: お邪魔します
+  spelling: おじゃまします
+  meaning: xin phép làm phiền (khi vào nhà)
+- kanji: なるほど
+  spelling: なるほど
+  meaning: thì ra là vậy, quả nhiên
+- kanji: 日本食
+  spelling: にほんしょく
+  meaning: món ăn Nhật
+- kanji: イタリア
+  spelling: イタリア
+  meaning: Ý
+- kanji: ビジネス
+  spelling: ビジネス
+  meaning: kinh doanh
+- kanji: ラッキー
+  spelling: ラッキー
+  meaning: may mắn
+- kanji: 半額
+  spelling: はんがく
+  meaning: nửa giá
+- kanji: 森
+  spelling: もり
+  meaning: rừng
+- kanji: 林
+  spelling: はやし
+  meaning: rừng thưa, rừng nhỏ
+- kanji: セール
+  spelling: セール
+  meaning: giảm giá
+- kanji: 詳しい
+  spelling: くわしい
+  meaning: chi tiết, am hiểu, tường tận
+- kanji: 見つかる
+  spelling: みつかる
+  meaning: được tìm thấy
+- kanji: 鳴く
+  spelling: なく
+  meaning: kêu, hót (chim, thú)
+- kanji: 光る
+  spelling: ひかる
+  meaning: phát sáng, lấp lánh
+- kanji: 盗む
+  spelling: ぬすむ
+  meaning: ăn trộm
+- kanji: ちなみに
+  spelling: ちなみに
+  meaning: nhân tiện
+- kanji: 出口
+  spelling: でぐち
+  meaning: lối ra
+- kanji: 見合わせ
+  spelling: みあわせ
+  meaning: tạm dừng để ngắm
+- kanji: 熱い
+  spelling: あつい
+  meaning: nóng (cảm giác)
+- kanji: 安全
+  spelling: あんぜん
+  meaning: an toàn
+- kanji: 飲食
+  spelling: いんしょく
+  meaning: ăn uống
+- kanji: どういう
+  spelling: どういう
+  meaning: như thế nào, loại nào
+- kanji: 強い言葉
+  spelling: つよいことば
+  meaning: lời lẽ mạnh mẽ
+- kanji: 〜ぞ
+  spelling: 〜ぞ
+  meaning: nhé, đấy (nam giới, nhấn mạnh)
+- kanji: 方言
+  spelling: ほうげん
+  meaning: phương ngữ, tiếng địa phương
+- kanji: 寺
+  spelling: てら
+  meaning: chùa
+- kanji: 醤油
+  spelling: しょうゆ
+  meaning: xì dầu
+- kanji: カレンダー
+  spelling: カレンダー
+  meaning: lịch
+- kanji: セロテープ
+  spelling: セロテープ
+  meaning: băng keo trong
+- kanji: ソース
+  spelling: ソース
+  meaning: sốt
+- kanji: フォーク
+  spelling: フォーク
+  meaning: nĩa
+- kanji: バンジージャンプ
+  spelling: バンジージャンプ
+  meaning: nhảy bungee
+- kanji: ラッピング
+  spelling: ラッピング
+  meaning: gói quà
+- kanji: お祝い
+  spelling: おいわい
+  meaning: quà mừng, lời chúc mừng
