@@ -699,4 +699,32 @@
     - あの子は大人っぽい。
     - 最近、忘れっぽくなった。
     - このスープは水っぽくて、味が薄い。
-
+- formula: 〜ていく
+  structure: Vて + いく
+  meaning: V đi (xa khỏi người nói);V thay đổi từ hiện tại đến tương lai
+  example:
+    - これから、もっと寒くなっていくと思います。
+    - これから駅まで歩いていく。
+- formula: 〜てくる
+  structure: Vて + くる
+  meaning: V đến (gần người nói);V thay đổi từ quá khứ đến hiện tại
+  example:
+    - 最近はとても暑くなってきた。
+    - 弟が学校から帰ってきた。
+- formula: 〜とともに
+  structure: (1) N + とともに/(2) N/Nである/A/Aである/Vる + とともに/(3) N/Vる + とともに
+  meaning: (1) Đồng hành cùng N (formal hơn と)/(2) Vừa ~ Vừa ~/(3) Càng ~ Càng ~;Cùng với ~ thì ~
+  example:
+    - 家族とともに、海外で新しい生活を始めた。
+    - 大人は、自由であるとともに責任もある。
+    - AIの発達とともに、人間の働き方も変わっていくだろう。
+- formula: 〜につれて
+  structure: N/Vる + につれて
+  meaning: N/V kéo theo ~;Cùng với ~ thì ~ ;Càng ~ càng ~ (sự thật hiển nhiên)
+  example:
+    - 経済の発展につれて、人々の生活水準も向上した。
+- formula: 〜も〜ば〜も
+  structure: N1も + Vば/Aければ/Nなら + N2も
+  meaning: Cả N1, N2 đều ~; Có N1 cũng có N2 ~
+  example:
+    - この町には、コンビニもなければ、スーパーもない。
