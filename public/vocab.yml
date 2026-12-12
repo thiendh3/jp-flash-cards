@@ -6699,7 +6699,7 @@
   meaning: gia đình
 - kanji: お宅
   spelling: おたく
-  meaning: nhà (của người khác)
+  meaning: nhà (của người bề trên)
 - kanji: 旅行客
   spelling: りょこうきゃく
   meaning: khách du lịch
@@ -8317,3 +8317,165 @@
 - kanji: 当たる
   spelling: あたる
   meaning: trúng (số)
+- kanji: ボタン
+  spelling: ボタン
+  meaning: nút bấm
+- kanji: 出す
+  spelling: だす
+  meaning: đưa ra, nộp, gửi; khỏi (bệnh)
+- kanji: 楽しみにする
+  spelling: たのしみにする
+  meaning: mong chờ, háo hức
+- kanji: キャンプ場
+  spelling: キャンプじょう
+  meaning: khu cắm trại
+- kanji: メーカー
+  spelling: メーカー
+  meaning: nhà sản xuất, hãng
+- kanji: 点を取る
+  spelling: てんをとる
+  meaning: lấy điểm, đạt điểm
+- kanji: 帰国
+  spelling: きこく
+  meaning: về nước
+- kanji: もし
+  spelling: もし
+  meaning: nếu, giả sử
+- kanji: つまみ
+  spelling: つまみ
+  meaning: đồ nhắm; núm vặn
+- kanji: 不動産屋
+  spelling: ふどうさんや
+  meaning: công ty/cửa hàng bất động sản
+- kanji: 秋
+  spelling: あき
+  meaning: mùa thu
+- kanji: 橋
+  spelling: はし
+  meaning: cây cầu
+- kanji: 踏み切り
+  spelling: ふみきり
+  meaning: chỗ chắn tàu, giao cắt đường sắt
+- kanji: 夕方
+  spelling: ゆうがた
+  meaning: chiều tối
+- kanji: お茶をする
+  spelling: おちゃをする
+  meaning: đi uống trà/cà phê
+- kanji: 交渉
+  spelling: こうしょう
+  meaning: đàm phán, thương lượng
+- kanji: マッサージ
+  spelling: マッサージ
+  meaning: massage
+- kanji: まっすぐ
+  spelling: まっすぐ
+  meaning: thẳng, đi thẳng
+- kanji: 〜億
+  spelling: 〜おく
+  meaning: ~ trăm triệu
+- kanji: 〜目
+  spelling: 〜め
+  meaning: thứ ~ (hậu tố chỉ thứ tự)
+- kanji: ほら
+  spelling: ほら
+  meaning: này, nhìn kìa
+- kanji: 110番
+  spelling: ひゃくとおばん
+  meaning: số 110 (cảnh sát Nhật)
+- kanji: 119番
+  spelling: ひゃくじゅうきゅうばん
+  meaning: số 119 (cứu hỏa, cấp cứu Nhật)
+- kanji: 玉ねぎ
+  spelling: たまねぎ
+  meaning: hành tây
+- kanji: 最低でも
+  spelling: さいていでも
+  meaning: ít nhất thì, tối thiểu cũng
+- kanji: お子さん
+  spelling: おこさん
+  meaning: con (của người khác, cách nói lịch sự)
+- kanji: 先方
+  spelling: せんぽう
+  meaning: phía đối phương, bên kia
+- kanji: やる
+  spelling: やる
+  meaning: làm (thể thông thường của する); tưới (nước)
+- kanji: ご存知
+  spelling: ごぞんじ
+  meaning: biết (kính ngữ của 知っている)
+- kanji: ご覧になる
+  spelling: ごらんになる
+  meaning: xem (kính ngữ của 見る)
+- kanji: 召し上がる
+  spelling: めしあがる
+  meaning: ăn, uống (kính ngữ của 食べる/飲む)
+- kanji: おっしゃる
+  spelling: おっしゃる
+  meaning: nói (kính ngữ của 言う)
+- kanji: なさる
+  spelling: なさる
+  meaning: làm (kính ngữ của する)
+- kanji: ようこそお越しくださいました
+  spelling: ようこそおこしくださいました
+  meaning: cảm ơn/chào mừng quý khách đã đến
+- kanji: 刺身
+  spelling: さしみ
+  meaning: sashimi, cá sống
+- kanji: 刺身定食
+  spelling: さしみていしょく
+  meaning: cơm set sashimi
+- kanji: 定食
+  spelling: ていしょく
+  meaning: cơm set, suất ăn cố định
+- kanji: お手洗い
+  spelling: おてあらい
+  meaning: nhà vệ sinh (cách nói lịch sự)
+- kanji: さきほど
+  spelling: さきほど
+  meaning: ban nãy, lúc nãy (cách nói lịch sự của さっき)
+- kanji: 契約書
+  spelling: けいやくしょ
+  meaning: hợp đồng, bản hợp đồng
+- kanji: 部下
+  spelling: ぶか
+  meaning: cấp dưới, nhân viên dưới quyền
+- kanji: 後ほど
+  spelling: のちほど
+  meaning: lát nữa, sau (khiêm nhường/lịch sự của 後で)
+- kanji: お目にかかる
+  spelling: おめにかかる
+  meaning: gặp (khiêm nhường ngữ của 会う)
+- kanji: いただく
+  spelling: いただく
+  meaning: nhận (khiêm nhường ngữ của もらう); ăn, uống (khiêm nhường ngữ của 食べる/飲む)
+- kanji: 伺う
+  spelling: うかがう
+  meaning: hỏi, nghe; đến thăm (khiêm nhường ngữ của 聞く/訪ねる/行く)
+- kanji: おる
+  spelling: おる
+  meaning: ở, có (khiêm nhường ngữ của いる)
+- kanji: いたします
+  spelling: いたします
+  meaning: làm (khiêm nhường ngữ của します)
+- kanji: ございます
+  spelling: ございます
+  meaning: có, là (lịch sự/khiêm nhường của あります/です)
+- kanji: 参ります
+  spelling: まいります
+  meaning: đi, đến (khiêm nhường ngữ của 行きます/来ます)
+- kanji: 申します
+  spelling: もうします
+  meaning: nói, tên là (khiêm nhường ngữ của 言います)
+- kanji: 申し上げる
+  spelling: もうしあげる
+  meaning: nói (khiêm nhường ngữ, mức cao hơn 申す, của 言う)
+- kanji: 存じます
+  spelling: ぞんじます
+  meaning: nghĩ, biết (khiêm nhường ngữ của 思います/知っています)
+- kanji: 存じ上げる
+  spelling: ぞんじあげる
+  meaning: biết (người) (khiêm nhường ngữ của 知っている, mức cao hơn 存じる)
+- kanji: おかけください
+  spelling: おかけください
+  meaning: xin mời ngồi (kính ngữ của 座ってください)
