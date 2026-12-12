@@ -1455,8 +1455,9 @@
 - kanji: 期限
   spelling: きげん
   meaning: thời hạn
-- spelling: かける
-  meaning: treo, gọi (điện), đeo (kính), bắt đầu (掛ける・懸ける)
+- kanji: 掛ける
+  spelling: かける
+  meaning: treo, gọi (điện), đeo (kính); khoá (chìa khoá); rưới (sốt)
 - kanji: 予測
   spelling: よそく
   meaning: dự đoán
@@ -4165,7 +4166,7 @@
 - kanji: 家賃
   spelling: やちん
   meaning: tiền thuê nhà
-- kanji: うそ
+- kanji: 嘘
   spelling: うそ
   meaning: lời nói dối
 - kanji: 化学
@@ -7863,3 +7864,138 @@
 - kanji: 沸騰
   spelling: ふっとう
   meaning: sôi, sôi sục
+- kanji: 甥っ子
+  spelling: おいっこ
+  meaning: cháu trai (con của anh chị em)
+- kanji: 姪っ子
+  spelling: めいっこ
+  meaning: cháu gái (con của anh chị em)
+- kanji: 手袋
+  spelling: てぶくろ
+  meaning: găng tay
+- kanji: おもちゃ
+  spelling: おもちゃ
+  meaning: đồ chơi
+- kanji: ぬいぐるみ
+  spelling: ぬいぐるみ
+  meaning: thú nhồi bông
+- kanji: みかん
+  spelling: みかん
+  meaning: quýt
+- kanji: 彼の方
+  spelling: あのかた
+  meaning: vị ấy (sama, gọi lịch sự)
+- kanji: こちらの方
+  spelling: こちらのかた
+  meaning: vị này (sama, gọi lịch sự)
+- kanji: コーヒーカップ
+  spelling: コーヒーカップ
+  meaning: tách cà phê
+- kanji: シャーペン
+  spelling: シャーペン
+  meaning: bút chì bấm
+- kanji: セーター
+  spelling: セーター
+  meaning: áo len
+- kanji: ティッシュ
+  spelling: ティッシュ
+  meaning: khăn giấy
+- kanji: メロン
+  spelling: メロン
+  meaning: dưa lưới
+- kanji: 親切にする
+  spelling: しんせつにする
+  meaning: đối xử tử tế, giúp đỡ
+- kanji: アドバイス
+  spelling: アドバイス
+  meaning: lời khuyên
+- kanji: スピーチ
+  spelling: スピーチ
+  meaning: bài phát biểu
+- kanji: 太る
+  spelling: ふとる
+  meaning: béo lên, tăng cân
+- kanji: 痩せる
+  spelling: やせる
+  meaning: gầy đi, giảm cân
+- kanji: 長生き
+  spelling: ながいき
+  meaning: sống lâu, trường thọ
+- kanji: 建築家
+  spelling: けんちくか
+  meaning: kiến trúc sư
+- kanji: 物語
+  spelling: ものがたり
+  meaning: câu chuyện, truyện
+- kanji: チーム
+  spelling: チーム
+  meaning: đội, nhóm
+- kanji: 行う
+  spelling: おこなう
+  meaning: tiến hành, thực hiện
+- kanji: 吠える
+  spelling: ほえる
+  meaning: sủa, gầm
+- kanji: リサイクル
+  spelling: リサイクル
+  meaning: tái chế
+- kanji: 勝手に
+  spelling: かってに
+  meaning: tự ý, tự tiện
+- kanji: 咳
+  spelling: せき
+  meaning: ho
+- kanji: 階段
+  spelling: かいだん
+  meaning: cầu thang
+- kanji: エスカレーター
+  spelling: エスカレーター
+  meaning: thang cuốn
+- kanji: （嘘を）つく
+  spelling: （うそを）つく
+  meaning: nói dối
+- kanji: 故障
+  spelling: こしょう
+  meaning: hỏng hóc, sự cố
+- kanji: 自分で
+  spelling: じぶんで
+  meaning: tự mình
+- kanji: おかげさまで
+  spelling: おかげさまで
+  meaning: tạ ơn trời
+- kanji: ご心配をおかけする
+  spelling: ごしんぱいをおかけする
+  meaning: khiến ai đó phải lo lắng
+- kanji: 骨
+  spelling: ほね
+  meaning: xương
+- kanji: 持ち運び
+  spelling: もちはこび
+  meaning: mang theo, di chuyển (tiện mang theo)
+- kanji: 二日酔い
+  spelling: ふつかよい
+  meaning: say rượu hôm sau, nôn nao, say nguội
+- kanji: ココナッツオイル
+  spelling: ココナッツオイル
+  meaning: dầu dừa
+- kanji: コンクリート
+  spelling: コンクリート
+  meaning: bê tông
+- kanji: ゴム
+  spelling: ゴム
+  meaning: cao su, dây thun
+- kanji: ハンバーガー
+  spelling: ハンバーガー
+  meaning: bánh hamburger
+- kanji: ヒール
+  spelling: ヒール
+  meaning: gót giày
+- kanji: プラスチック
+  spelling: プラスチック
+  meaning: nhựa
+- kanji: 何（を）やってるの・何（を）やって（い）るんですか
+  spelling: なに（を）やってるの・なに（を）やって（い）るんですか
+  meaning: bạn đang làm gì thế! (ngạc nhiên trước hành động)
+- kanji: 目が悪い
+  spelling: めがわるい
+  meaning: mắt kém, thị lực yếu
