@@ -728,3 +728,63 @@
   meaning: Cả N1, N2 đều ~; Có N1 cũng có N2 ~
   example:
     - この町には、コンビニもなければ、スーパーもない。
+- formula: 〜上で
+  structure: Vた/Nの + 上で
+  meaning: Sau khi V/N thì mới ~
+  example:
+    - 両親と相談した上で、返事をします。
+- formula: 〜上に
+  structure: Nの/Nである/Aな/Aである/Aい/Vる/Vた + 上に
+  meaning: Hơn nữa/Thêm vào đó (cùng chủ ngữ, cùng tính chất)
+  example:
+    - あの人は嘘をつく上に、約束を守らない人だ。
+- formula: 〜ないことは（も）ない
+  structure: V(ない)/A(い)く/A(な)で/Nで + ないことは（も）ない
+  meaning: Không phải là không ~/Có lẽ ~/Có thể là ~
+  example:
+    - 頑張ればできないことはないんだけど。
+- formula: 〜に違いない
+  structure: Thể thường/Aである/Nである + に違いない
+  meaning: Chắc chắn là ~/Nhất định là ~ (dựa trên suy đoán của người nói)
+  example:
+    - 彼女は今日も、遅刻してくるに違いない。
+- formula: 〜に相違ない
+  structure: Thể thường/Aである/Nである + に相違ない
+  meaning: Chắc chắn là ~/Nhất định là ~ (dựa trên suy đoán của người nói) (văn viết của に違いない)
+  example:
+    - この会社は辞める人が多いので、何か問題があるに相違ない。
+- formula: 〜抜きで
+  structure: N + 抜きで
+  meaning: ~ mà không N/ ~ bỏ N ra (bình thường sẽ có nhưng khi này thì không)
+  example:
+    - 今日はとても忙しかったので、休憩抜きで働いた。
+- formula: 〜かのよう
+  structure: Thể thường/Aである/Nである/N + かのよう + だ/に/な
+  meaning: Cứ như thể là ~ (ví von)
+  example:
+    - 今日はサウナにいるかのように暑いです。
+- formula: 〜からといって
+  structure: Thể thường/Aだ/Aである/Nだ/Nである + からといって
+  meaning: Dẫu nói là ~ (về sau ngược với về trước)
+  example:
+    - お金だたくさんあるからといって、幸せとは限りません。
+- formula: 〜以来
+  structure: Vて/N + 以来
+  meaning: Kể từ khi ~ (cột mốc, sự kiện) (sau đó diễn ra liên tục)
+  example:
+    - 彼女に会って以来、ずっと彼女のことを考えている。
+- formula: 〜をもとに（して）
+  structure: N + をもとに（して）
+  meaning: Căn cứ, dựa vào N ~ (refer)
+  example:
+    - 彼は自分の経験をもとに、本を書いた。
+- formula: 〜に限る
+  structure: N/Vる/Vない + に限る
+  meaning: ~ là tốt nhất (lịch sự hơn của 〜のが一番いい)
+  example:
+    - 夏はビールに限る。
+- formula: 〜くせに
+  structure: Vthường/Nの/A + くせに
+  meaning: ~ vậy mà (bất mãn, không ngờ trước điểm xấu của người khác)
+  example:
+    - あいつは新人のくせに、いつも威張っている。
